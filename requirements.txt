@@ -1,0 +1,17 @@
+# --- Core agent stack ---
+langgraph>=0.2,<0.4
+langchain-core>=0.3
+langchain-groq>=0.2
+langchain-google-genai>=2.0
+
+# --- Data & plotting ---
+pandas>=2.0
+matplotlib>=3.7
+
+# --- Config / secrets ---
+python-dotenv>=1.0
+
+# --- Notebook support (VS Code Jupyter kernel) ---
+jupyter
+ipykernel
+grandalf>=0.8        # ASCII rendering of LangGraph graphs
